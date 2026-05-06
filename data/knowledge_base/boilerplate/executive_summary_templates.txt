@@ -1,0 +1,68 @@
+REUSABLE BOILERPLATE — EXECUTIVE SUMMARY TEMPLATES
+North Shore University — Proposal Development Office
+Last updated: January 2025
+
+NOTE FOR AI SYSTEM: These are template fragments with [BRACKETED PLACEHOLDERS].
+Use these as starting points and adapt to the specific opportunity.
+
+─────────────────────────────────────────────────────────────
+TEMPLATE A — Resilience / Community Development (FEMA, CDBG, HUD)
+─────────────────────────────────────────────────────────────
+
+[COMMUNITY NAME]'s [SPECIFIC CHALLENGE] affects [NUMBER] residents and [ECONOMIC IMPACT STATEMENT].
+Without coordinated intervention, [CONSEQUENCE OF INACTION].
+
+North Shore University (NSU) proposes a [PROJECT DURATION]-month [PROJECT TITLE] that will
+[OUTCOME 1], [OUTCOME 2], and [OUTCOME 3]. Our approach builds on [NUMBER] years of direct
+experience in [RELEVANT DOMAIN], including [SPECIFIC PRIOR PROJECT REFERENCE].
+
+What distinguishes our approach is [KEY DIFFERENTIATOR]. Unlike approaches that [COMPETITOR WEAKNESS],
+our model [SPECIFIC ADVANTAGE]. This is not aspirational — we have demonstrated this methodology
+in [PLACE], achieving [SPECIFIC OUTCOME WITH NUMBERS].
+
+We are requesting $[AMOUNT] over [PERIOD] to [CORE ACTIVITIES]. This investment will generate
+[ROI STATEMENT — e.g., "an estimated $[X] in avoided costs" or "serve [N] beneficiaries annually"].
+[COST MATCH STATEMENT IF APPLICABLE].
+
+─────────────────────────────────────────────────────────────
+TEMPLATE B — Education / Workforce Development (Ed Dept, NSF, DOL)
+─────────────────────────────────────────────────────────────
+
+[TARGET POPULATION] in [GEOGRAPHY] face significant barriers to [DESIRED OUTCOME].
+[SPECIFIC DATA POINT: e.g., "Only 23% of first-generation students complete STEM degrees within 6 years,
+compared to 58% of their peers."]. This gap represents not just individual lost opportunity but a
+systemic failure to develop the workforce [REGION/SECTOR] urgently needs.
+
+NSU's [PROGRAM NAME] addresses this gap through a research-validated, three-component model:
+(1) [COMPONENT 1 — INTERVENTION], (2) [COMPONENT 2 — SUPPORT], and (3) [COMPONENT 3 — OUTCOME].
+Each component is grounded in peer-reviewed evidence and has been piloted at NSU since [YEAR]
+with [PILOT OUTCOME].
+
+We have built the partnerships necessary to scale this work. [PARTNER NAME] brings [ASSET],
+[PARTNER NAME] contributes [ASSET], and our [FACULTY/STAFF LEAD] has [SPECIFIC CREDENTIAL].
+Together, this team has successfully managed $[AMOUNT] in prior federal awards with zero audit findings.
+
+─────────────────────────────────────────────────────────────
+TEMPLATE C — Research / SBIR-STTR / NIH / NSF
+─────────────────────────────────────────────────────────────
+
+[RESEARCH PROBLEM STATEMENT IN ONE SENTENCE]. Current approaches suffer from [SPECIFIC LIMITATION],
+creating a critical gap that this project directly addresses.
+
+The [PROJECT NAME] will [SPECIFIC RESEARCH OBJECTIVE] using [METHODOLOGY]. Our preliminary data
+(attached as Appendix [X]) demonstrates [SPECIFIC FINDING] in [SAMPLE/CONTEXT], establishing
+the scientific basis for this work and de-risking the proposed approach.
+
+Dr. [PI NAME]'s laboratory has [SPECIFIC TRACK RECORD: publications, prior grants, relevant expertise].
+The proposed research is innovative because [SPECIFIC INNOVATION — not incremental, but novel contribution].
+If successful, this work will [IMPACT STATEMENT — clinical, commercial, policy, or scientific].
+
+─────────────────────────────────────────────────────────────
+STANDARD CLOSING PARAGRAPH (all templates)
+─────────────────────────────────────────────────────────────
+
+North Shore University is a proven steward of federal resources. Our single audit (2 CFR 200)
+has produced clean opinions for eight consecutive years. We maintain a federally negotiated
+indirect cost rate of 52% MTDC and a dedicated sponsored research administration office of
+24 professionals. We are ready to begin work immediately upon award and are committed to
+[AGENCY]'s mission to [AGENCY MISSION STATEMENT].

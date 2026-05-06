@@ -1,0 +1,65 @@
+PRICING AND BUDGET GUIDANCE — NORTH SHORE UNIVERSITY
+Office of Sponsored Research | For Internal Proposal Development Use
+
+FEDERALLY NEGOTIATED INDIRECT COST RATE
+Rate: 52% of Modified Total Direct Costs (MTDC)
+Negotiated with: Department of Health and Human Services (DHHS)
+Rate Agreement Date: June 14, 2023
+Applicable Period: Through June 30, 2026
+Next renegotiation: Estimated April 2026
+
+MTDC DEFINITION (Per 2 CFR 200.1):
+MTDC includes: salaries and wages, fringe benefits, materials and supplies,
+services, travel, and subcontracts up to $25,000 per subcontract.
+MTDC EXCLUDES: equipment (>$5,000 unit cost), capital expenditures,
+patient care costs, rental costs for off-site facilities, tuition remission,
+subcontract costs beyond first $25,000, and scholarships/fellowships.
+
+STANDARD FRINGE BENEFIT RATES (FY2025)
+Faculty (9-month): 32.1% of salaries
+Faculty (12-month): 35.4% of salaries
+Administrative staff: 38.7% of salaries
+Graduate Research Assistants: 8.2% (includes health insurance, no retirement)
+Post-doctoral researchers: 28.9% of salaries
+Hourly/part-time: 12.4% of wages
+
+STANDARD SALARY RATES (FY2025 — for budgeting purposes)
+Full Professor: $145,000–$185,000 (12-month)
+Associate Professor: $110,000–$140,000 (12-month)
+Assistant Professor: $88,000–$108,000 (12-month)
+Research Scientist (Sr.): $78,000–$95,000
+Research Scientist: $58,000–$75,000
+Project Manager: $65,000–$80,000
+Graduate Research Assistant: $28,000–$32,000 (academic year), $14/hour (summer hourly)
+Post-doctoral Researcher: $55,000–$68,000
+
+COST SHARE / MATCHING NOTES
+- NSU's institutional match capacity: up to 10% of project value from general funds
+- In-kind contributions: Faculty time (at fringe-inclusive rate) is allowable
+- Third-party cost share: Requires written commitment letters and audit trail
+- Cost share policy: NSU does not commit cost share unless required by the sponsor.
+  If required, route through VPR office for approval.
+
+SUBAWARD CONSIDERATIONS
+- Each subaward requires a scope of work, budget, and budget justification
+- First $25,000 of each subaward is in MTDC base; remainder is excluded
+- Subrecipient monitoring plan required for all subawards >$25,000
+- NSU preferred subaward partners: See partnership register (Sharepoint)
+
+EQUIPMENT BUDGET NOTES
+- Equipment (>$5,000) excluded from MTDC — no indirect charged
+- Equipment purchases require pre-approval from VPR if >$25,000
+- No equipment purchases in final 90 days of project
+
+COMMON FEDERAL GRANT BUDGET RESTRICTIONS
+- NIH salary cap (2025): Executive Level II = $221,900 (use this for senior PIs)
+- NSF: No indirect costs on training grants (separate rate of 26% applies)
+- FEMA: Indirect costs capped at federally negotiated rate (our 52% applies)
+- DoEd: Some programs have indirect cost limits — check FOA
+- USDA: Rural Development grants typically allow 100% of indirect rate
+
+PRICING STRATEGY NOTES
+- For competitive grants: do NOT reduce scope to reduce cost. Reduce scope of work.
+- For formula/entitlement grants: maximize allowed budget categories
+- Contingency: not typically allowable in federal grants — embed in realistic estimates
+- Escalation factor: budget 3-4% annual salary escalation for multi-year awards

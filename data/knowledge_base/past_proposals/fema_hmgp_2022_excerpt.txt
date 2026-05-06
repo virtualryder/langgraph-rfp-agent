@@ -1,0 +1,51 @@
+EXCERPT FROM: North Shore University FEMA HMGP Application (2022)
+Project: Essex County Coastal Resilience Planning Initiative
+Award received: $780,000 | Completed on time, zero audit findings
+
+--- EXECUTIVE SUMMARY (EXCERPT) ---
+
+Essex County's 30-mile coastline is home to six municipalities serving a combined population of 87,000 residents and supporting $2.4 billion in annual economic activity. Rising sea levels, increased storm intensity, and aging infrastructure have created compounding vulnerabilities that no single municipality can address alone.
+
+North Shore University (NSU) proposes a 24-month Coastal Resilience Planning Initiative that will deliver six interconnected Municipal Hazard Mitigation Plans, a shared regional GIS platform, and an ongoing Municipal Resilience Collaborative to sustain planning capacity beyond the grant period. Our approach is grounded in FEMA's Community Lifelines framework and validated by Dr. James Kowalski's 12 years of applied resilience research in coastal New England.
+
+NSU has the only federally certified Coastal Risk Assessment Lab north of Boston, giving us unique capacity to model storm surge, sea level rise scenarios, and infrastructure failure cascades at the parcel level. This scientific foundation will ensure that municipal plans are not aspirational documents but actionable decision tools that elected officials and emergency managers can implement immediately.
+
+--- TECHNICAL APPROACH (EXCERPT) ---
+
+PHASE 1 — Community Engagement and Data Collection (Months 1-6)
+NSU will conduct structured discovery sessions in all six municipalities using our validated Community Resilience Assessment Protocol (CRAP v3.1), which incorporates FEMA's Threat and Hazard Identification and Risk Assessment (THIRA) methodology. We will collect:
+- Infrastructure inventory data from municipal GIS and tax assessor records
+- Oral history interviews with 120+ long-term residents and municipal staff
+- Historical flood, storm, and damage records from 1950-present
+- Economic activity data from regional planning agency (MAPC)
+
+All data will be ingested into our shared Regional Resilience GIS Platform (RRGP), built on ArcGIS Enterprise and open-source QGIS, hosted on NSU's NIST-compliant cloud infrastructure.
+
+PHASE 2 — Risk Modeling and Scenario Analysis (Months 7-14)
+Using NOAA SLOSH (Sea, Lake, and Overland Surges from Hurricanes) model data integrated with local infrastructure data, our team will model:
+- 100-year flood event scenarios under current and 2050 sea level projections
+- Infrastructure failure cascades (power, water, transportation, communications)
+- Economic impact by sector and census tract
+
+Results will be presented at community open houses and incorporated into draft plans.
+
+PHASE 3 — Plan Development and Adoption (Months 15-24)
+NSU faculty and planning staff will work directly with each municipality's LEPC (Local Emergency Planning Committee) to develop FEMA-compliant Local Hazard Mitigation Plans. Plans will be submitted to FEMA Region 1 for approval as part of this grant.
+
+--- PAST PERFORMANCE (EXCERPT) ---
+
+Over the past decade, NSU's Environmental Resilience Lab has completed 11 municipal resilience planning engagements in Massachusetts, Connecticut, and Rhode Island, totaling $4.2M in project value. All 11 engagements were completed on schedule and within budget. Key results include:
+- 23 FEMA-compliant Local Hazard Mitigation Plans adopted by municipal governments
+- $8.7M in hazard mitigation infrastructure funded based on NSU-developed plans
+- 3 municipalities received FEMA Community Rating System (CRS) Class improvements
+- 0 audit findings across 8 federal awards in this program area
+
+--- BUDGET NARRATIVE EXCERPT ---
+
+Personnel (52% of total budget — $405,600)
+Dr. James Kowalski (PI, 0.20 FTE): $38,400/yr — Provides scientific leadership and final deliverable review
+Ms. Chen Liu (Project Manager, 1.0 FTE): $72,000/yr — Day-to-day project coordination, community liaison
+Three Graduate Research Assistants (0.50 FTE each): $22,000/yr each — GIS data collection and analysis
+
+Indirect Costs: 52% MTDC on direct costs excluding equipment and subawards = $198,432
+Federal-to-cost share ratio: 75/25 (NSU contributing $195,000 in cost share via faculty time and facilities)

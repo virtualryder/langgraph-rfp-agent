@@ -1,0 +1,87 @@
+ORGANIZATION CAPABILITY STATEMENT
+North Shore University — Office of Research and Innovation
+Updated: March 2025
+
+ORGANIZATIONAL OVERVIEW
+North Shore University (NSU) is a public research university serving 18,400 students across three campuses in Massachusetts. NSU holds R2 Carnegie Classification (High Research Activity) and has received over $47M in externally funded research awards in FY2024. NSU is a Minority-Serving Institution (MSI) with 42% of students identifying as first-generation college students.
+
+FEDERAL REGISTRATIONS AND CERTIFICATIONS
+- SAM.gov UEI: NSUMT74892K1
+- SAM.gov Registration Expiration: October 15, 2025 (renewal scheduled August 2025)
+- DUNS: 847291045
+- CAGE Code: 7AK92
+- NTIA BEAD Eligible Institution: Yes
+- HSI (Hispanic-Serving Institution): Pending designation (application filed January 2025)
+- Federally Negotiated Indirect Cost Rate: 52% (MTDC) — Rate Agreement with DHHS dated June 2023
+- Congressional District: MA-06
+
+NAICS CODES
+611310 — Colleges, Universities, and Professional Schools (Primary)
+541715 — Research and Development in the Physical, Engineering, and Life Sciences
+541512 — Computer Systems Design Services
+
+PAST PERFORMANCE — SELECTED FEDERAL GRANTS (Last 5 Years)
+
+1. NSF ADVANCE Institutional Transformation Grant
+   Award: $1,200,000 | Period: 2022–2025 | Status: Active
+   Description: Gender equity in STEM faculty recruitment and retention
+   PI: Dr. Maria Santos, Dept. of Organizational Psychology
+   Key outcomes: 23% increase in women in STEM tenure-track positions; 3 publications
+
+2. U.S. Department of Education — Title III Strengthening Institutions Grant
+   Award: $2,500,000 | Period: 2021–2026 | Status: Active
+   Description: STEM pipeline and student success programs for low-income students
+   PM: Office of Academic Affairs
+   Key outcomes: 18% improvement in STEM retention rates for Pell-eligible students
+
+3. FEMA Hazard Mitigation Grant Program (HMGP)
+   Award: $780,000 | Period: 2022–2024 | Status: Completed
+   Description: Community resilience planning for coastal municipalities in Essex County
+   PI: Dr. James Kowalski, Dept. of Environmental Science
+   Key outcomes: 6 municipal resilience plans completed; adopted by all 6 towns; $3.2M in avoided damages per FEMA assessment
+
+4. NIH R25 — Cancer Education Grant
+   Award: $625,000 | Period: 2023–2028 | Status: Active
+   Description: Cancer research training for underrepresented pre-doctoral students
+   PI: Dr. Sarah Kim, Dept. of Biology
+
+5. USDA Rural Development — Distance Learning and Telemedicine Grant
+   Award: $450,000 | Period: 2020–2022 | Status: Completed
+   Description: Rural broadband connectivity for three underserved counties
+   Final Report submitted; all deliverables completed on time and on budget
+
+ORGANIZATIONAL CAPACITY
+- Full-time Sponsored Research staff: 24 FTEs
+- Active grant portfolio: 67 awards, $47.2M
+- Audit status: Single Audit (2 CFR 200) — No findings in last 3 audit cycles
+- Financial management: PeopleSoft Grants Management System
+- Indirect cost recovery rate: 52% MTDC (negotiated with DHHS)
+
+KEY PERSONNEL
+
+Dr. Patricia A. Harrington, Ph.D. — Vice President for Research
+  - 25 years in academic research administration
+  - Former Deputy Director, NSF Division of Graduate Education
+  - Expertise: federal compliance, large consortium grants
+
+Dr. James Kowalski, Ph.D. — Director, Environmental Resilience Lab
+  - PI on 4 FEMA and DHS awards totaling $2.1M
+  - Expertise: GIS, climate adaptation, municipal planning
+  - Publications: 31 peer-reviewed articles in resilience science
+
+Ms. Angela Rivera, M.P.A. — Director, Grants Management
+  - Certified Research Administrator (CRA) — NCURA
+  - 15 years managing federal grant compliance
+  - Led SAM.gov audit response; zero findings
+
+ORGANIZATIONAL STRENGTHS
+1. Deep FEMA/DHS relationship — 4 completed awards in hazard mitigation and resilience
+2. Strong community partnerships — MOUs with 14 Massachusetts municipalities
+3. Equity focus — MSI status, strong track record serving underrepresented populations
+4. Research infrastructure — 3 federally certified labs, GIS center, HPC cluster
+5. Clean compliance record — zero audit findings, A-133 clean opinions for 8 consecutive years
+
+TEAMING PARTNERS (Available for Consortium Proposals)
+- Greenfield Community Services (CDFI, Greater Boston): community engagement, wraparound services
+- Essex Regional Emergency Management Agency: ICS-certified emergency planners
+- DataBridge Analytics LLC: data visualization, GIS, impact analysis

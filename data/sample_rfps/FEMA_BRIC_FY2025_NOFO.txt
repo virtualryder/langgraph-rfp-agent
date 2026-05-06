@@ -1,0 +1,189 @@
+NOTICE OF FUNDING OPPORTUNITY (NOFO)
+
+PROGRAM: Building Resilient Infrastructure and Communities (BRIC)
+FEDERAL AGENCY: Federal Emergency Management Agency (FEMA)
+DEPARTMENT: U.S. Department of Homeland Security (DHS)
+PROGRAM OFFICE: FEMA Grants Program Directorate / Hazard Mitigation Division
+
+NOFO NUMBER: DHS-25-MT-132-00-01
+CATALOG OF FEDERAL DOMESTIC ASSISTANCE (CFDA): 97.047
+ANNOUNCEMENT TYPE: Initial Announcement
+DATE OF ISSUANCE: February 14, 2025
+APPLICATION DEADLINE: May 30, 2025, 5:00 PM Eastern Time
+ESTIMATED TOTAL PROGRAM FUNDING: $1,000,000,000 (One Billion Dollars)
+AWARD CEILING: $50,000,000 per applicant
+AWARD FLOOR: $1,000,000 per subapplication
+EXPECTED NUMBER OF AWARDS: 150-250
+PERFORMANCE PERIOD: 4 years from award date
+COST SHARING / MATCHING: 25% non-federal match required (may be in-kind)
+
+─────────────────────────────────────────────────────────────
+SECTION A — PROGRAM DESCRIPTION
+─────────────────────────────────────────────────────────────
+
+A.1 OVERVIEW
+The Building Resilient Infrastructure and Communities (BRIC) program makes federal funds available to states, U.S. territories, federally-recognized tribal governments, and local governments for pre-disaster hazard mitigation activities. BRIC supports communities in implementing a sustained pre-disaster natural hazard risk reduction program with emphasis on the following focus areas:
+
+1. Building codes and standards adoption and enforcement
+2. Community resilience (including equity and access for underserved populations)
+3. Infrastructure systems (including lifeline systems)
+4. Natural systems
+5. Risk and resilience assessment
+6. Warning systems
+7. Mitigation planning
+
+A.2 MISSION ALIGNMENT
+FEMA's 2022-2026 Strategic Plan identifies "Leading Whole of Community in Emergency Management" and "Reducing the Complexity of FEMA" as core priorities. BRIC projects must demonstrate clear alignment with these priorities and specifically with FEMA's commitment to equity in disaster risk reduction.
+
+A.3 PROGRAM PRIORITIES FOR FY2025
+In FY2025, FEMA will prioritize applications that:
+- Serve communities with higher social vulnerability (SVI ≥ 0.75)
+- Incorporate nature-based solutions (e.g., living shorelines, urban tree canopy)
+- Build long-term planning and implementation capacity
+- Demonstrate regional coordination (multi-jurisdictional approaches)
+- Address climate change adaptation explicitly
+
+─────────────────────────────────────────────────────────────
+SECTION B — FEDERAL AWARD INFORMATION
+─────────────────────────────────────────────────────────────
+
+B.1 AWARD TYPE
+Hazard Mitigation Grant (non-competitive at state level; competitive at FEMA national level)
+
+B.2 ELIGIBLE ACTIVITIES
+- Capability and Capacity Building (C&CB): Up to 25% of State allocation may be used for C&CB activities without competition. This NOFO covers the competitive national allocation.
+- Infrastructure projects: construction, retrofit, elevation, acquisition
+- Planning: Local Hazard Mitigation Plans, regional resilience plans
+- Studies and research: if directly tied to mitigation action implementation
+- Warning and notification systems
+- Technical assistance to subapplicants
+
+B.3 INELIGIBLE ACTIVITIES
+- Response and recovery activities
+- Projects that solely address response capabilities without mitigation benefit
+- Projects in non-participating NFIP communities (exceptions apply)
+- Activities already completed before award
+
+─────────────────────────────────────────────────────────────
+SECTION C — ELIGIBILITY
+─────────────────────────────────────────────────────────────
+
+C.1 ELIGIBLE APPLICANTS
+This program uses a two-tier structure:
+- Applicants (Primary): State agencies, U.S. territory agencies, and federally-recognized tribal governments that apply directly to FEMA
+- Subapplicants: Local governments, state agencies, federally-recognized tribal governments, and certain private nonprofits that apply through the state/territory
+
+IMPORTANT: Private nonprofits and universities are eligible as SUBAPPLICANTS only, working through the State Hazard Mitigation Officer (SHMO). Contact your state SHMO to determine state application process and state deadlines (which may be earlier than the federal deadline above).
+
+C.2 ELIGIBILITY CRITERIA FOR SUBAPPLICANTS
+Subapplicant organizations must:
+1. Be registered and active in SAM.gov with a valid UEI
+2. Have a FEMA-approved Local Hazard Mitigation Plan (or state plan) in place, or the project must be a mitigation planning activity
+3. Be located in or serving a NFIP-participating community (verify at msc.fema.gov)
+4. Not be debarred, suspended, or excluded from federal assistance
+5. Have a federally negotiated or de minimis indirect cost rate on file with cognizant agency (if requesting indirect costs)
+6. Demonstrate financial management capacity
+
+C.3 SPECIAL ELIGIBILITY — INSTITUTIONS OF HIGHER EDUCATION
+Colleges and universities are eligible subapplicants for:
+- Mitigation planning activities
+- Research and technical assistance projects
+- Workforce development and training
+- Capability and capacity building
+
+Universities must apply through a state agency (SHMO). Maximum award to any single institution: $5,000,000.
+
+─────────────────────────────────────────────────────────────
+SECTION D — APPLICATION AND SUBMISSION REQUIREMENTS
+─────────────────────────────────────────────────────────────
+
+D.1 REQUIRED DOCUMENTS
+Applications must include ALL of the following:
+1. SF-424 (Application for Federal Assistance) — completed in Grants.gov
+2. SF-424C (Budget) or detailed budget spreadsheet
+3. Budget Narrative — must justify all cost categories
+4. Project Narrative (max 15 pages, 11-point Times New Roman, 1-inch margins)
+5. Environmental and Historic Preservation (EHP) Screening Memo
+6. FEMA Form 009-0-128 (Mitigation Plan Adoption Resolution)
+7. Statement of Assurances and Certifications
+8. SF-LLL (Lobbying Disclosure) if applicable
+9. Indirect cost rate agreement (if claiming indirect costs)
+10. Letters of support from project partners (up to 5, 1 page each)
+
+D.2 PAGE LIMITS
+- Project Narrative: Maximum 15 pages (excluding required attachments)
+- Budget Narrative: Maximum 8 pages
+- Partner letters: Maximum 1 page each, up to 5 letters
+
+D.3 SUBMISSION REQUIREMENTS
+- Submission through state SHMO (not directly to FEMA)
+- State deadline may vary — contact SHMO immediately
+- Federal system deadline: May 30, 2025, 5:00 PM Eastern (Grants.gov)
+- Late submissions will not be reviewed
+
+─────────────────────────────────────────────────────────────
+SECTION E — EVALUATION CRITERIA
+─────────────────────────────────────────────────────────────
+
+Applications will be evaluated on a 100-point scale:
+
+E.1 TECHNICAL MERIT (40 points)
+- Soundness of technical approach and methodology
+- Use of best available science and risk data
+- Feasibility of implementation within timeframe
+- Qualifications and experience of project team
+
+E.2 COMMUNITY IMPACT AND EQUITY (25 points)
+- Number of people protected and level of risk reduction
+- Degree to which project serves underserved/high-SVI communities
+- Nature-based solution integration
+- Long-term community benefit and sustainability
+
+E.3 COST-EFFECTIVENESS (15 points)
+- Benefit-Cost Analysis (BCA) ratio (FEMA BCA Toolkit required)
+- Cost per person protected
+- Reasonableness of budget relative to scope
+
+E.4 ORGANIZATIONAL CAPACITY AND PAST PERFORMANCE (20 points)
+- Demonstrated experience with comparable projects
+- Financial management capacity
+- Ability to comply with federal reporting requirements
+- Evidence of community partnerships and buy-in
+
+─────────────────────────────────────────────────────────────
+SECTION F — AWARD ADMINISTRATION
+─────────────────────────────────────────────────────────────
+
+F.1 REPORTING REQUIREMENTS
+- Quarterly Progress Reports due within 30 days of quarter end
+- Annual financial reports (SF-425)
+- Final Performance Report due 90 days after project end
+- Final Financial Report (SF-425) due 90 days after project end
+
+F.2 ALLOWABLE COSTS
+Costs must comply with 2 CFR Part 200 (Uniform Guidance) and FEMA's BRIC Policy (FP 301-113-24).
+Allowable cost categories: personnel, fringe benefits, travel, equipment, supplies, contractual (subawards), indirect costs.
+Equipment > $5,000 unit cost must receive prior approval.
+
+F.3 PERFORMANCE STANDARDS
+- Projects must demonstrate measurable risk reduction outcomes
+- Benefit-Cost Analysis must show BCA ratio ≥ 1.0
+- Subrecipients must complete projects within the 4-year performance period
+
+─────────────────────────────────────────────────────────────
+SECTION G — AGENCY CONTACTS
+─────────────────────────────────────────────────────────────
+
+FEMA Program Contact:
+Grants Program Directorate, Hazard Mitigation Division
+500 C Street SW, Washington, DC 20472
+bric-grants@fema.dhs.gov | (800) 621-FEMA
+
+State Contact (Massachusetts):
+Massachusetts Emergency Management Agency (MEMA)
+State Hazard Mitigation Officer: Contact MEMA at mema.state.ma.us
+Massachusetts state deadline: April 25, 2025 (EARLIER than federal deadline)
+
+─────────────────────────────────────────────────────────────
+END OF NOTICE OF FUNDING OPPORTUNITY
+─────────────────────────────────────────────────────────────
