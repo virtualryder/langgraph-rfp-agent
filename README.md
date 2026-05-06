@@ -2,10 +2,6 @@
 
 **Production-ready agentic workflow for analyzing government grants, NOFOs, and RFPs.**
 
-Built for forward-deployed AI architects and AI solutions engineers who need portfolio projects that reflect real enterprise complexity — not generic chatbots.
-
----
-
 ## What This Demonstrates
 
 | Capability | Implementation |
@@ -267,9 +263,9 @@ The graph is structured to be LangGraph Cloud-compatible — add `langgraph.json
 
 ---
 
-## Why This Matters for FDE Roles
+## Why This Matters 
 
-This project demonstrates the complete AI architect skillset for forward-deployed roles:
+This project demonstrates the complete AI architecture workflow 
 
 1. **Document intelligence** — not just "ask a PDF questions" but structured extraction with fallbacks
 2. **Multi-agent orchestration** — real state management, routing logic, error handling
